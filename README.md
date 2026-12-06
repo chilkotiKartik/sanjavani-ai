@@ -1,4 +1,14 @@
-# <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=220&section=header&text=Sanjeevani%20Voice%20AI&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Voice-First%20Triage%20%26%20Hospital%20Navigation%20for%20India&descFontSize=20&descAlignY=62" width="100%" alt="Sanjeevani Voice Banner" /></p>
+<div align="center">
+
+<img src="./assets/hero.svg" width="100%" alt="Sanjeevani Voice AI"/>
+
+<a href="https://github.com/chilkotikartik/sanjavani-ai"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=Sanjeevani%20Voice%20AI%20%E2%80%94%20TypeScript%3BVoice-first%20medical%20triage%20and%20hospital%20navigation%20for%20India%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="Sanjeevani Voice AI animated summary"/></a>
+
+<img src="https://img.shields.io/badge/TypeScript-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="TypeScript"/>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
   <a href="https://github.com/chilkotiKartik/sanjavani-ai/stargazers"><img src="https://img.shields.io/github/stars/chilkotiKartik/sanjavani-ai?style=for-the-badge&color=brightgreen&logo=github" alt="Stars" /></a>
@@ -18,11 +28,11 @@
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
-### 🎙️ **Speak naturally. Get the right next step.**
+### **Speak naturally. Get the right next step.**
 
 A voice-first medical triage and hyper-local hospital navigation assistant engineered for India.
 Someone describes what's wrong in **Bengali, Hindi, English or Hinglish**; Sanjeevani asks the critical follow-up questions, evaluates urgency in real-time with deterministic safety bounds, and connects patients with suitable hospitals.
@@ -31,9 +41,9 @@ Someone describes what's wrong in **Bengali, Hindi, English or Hinglish**; Sanje
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📱 Functional Prototype Showcase
+## Functional Prototype Showcase
 
 <table align="center" width="100%">
   <tr>
@@ -56,7 +66,7 @@ Someone describes what's wrong in **Bengali, Hindi, English or Hinglish**; Sanje
 </table>
 
 <details>
-<summary><b>📊 Click to view Live Browser Safety Verification & Evaluation Dashboard</b></summary>
+<summary><b> Click to view Live Browser Safety Verification & Evaluation Dashboard</b></summary>
 <br/>
 <div align="center">
   <img src="docs/assets/dashboard_eval.png" alt="Provable Browser Safety Dashboard & 65-Vignette Matrix" width="90%" style="border-radius: 12px; border: 1px solid #e2e8f0; box-shadow: 0 10px 30px rgba(0,0,0,0.08);" />
@@ -64,9 +74,9 @@ Someone describes what's wrong in **Bengali, Hindi, English or Hinglish**; Sanje
 </div>
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## ⚡ Key Highlights
+## Key Highlights
 
 ```mermaid
 graph LR
@@ -78,33 +88,33 @@ graph LR
     F --> G[📋 QR-Encrypted Patient Care Card]
 ```
 
-- 🚨 **Deterministic Circuit Breaker**: Pre-empts any LLM execution if critical emergency keywords or red flags are detected. Immediate emergency UI action to **112**.
-- 🌐 **Multilingual Voice Support**: Native auto-detection and low-latency response across Hindi, Bengali, English, and Hinglish.
-- 📶 **Zero-Network Offline Triage**: Pure in-browser rules and offline database ensure patient guidance even during network blackouts.
-- 🔒 **End-to-End Privacy**: Field-level AES-256-GCM message encryption, coarse Geohash resolution (no exact coordinates), automatic data retention purge.
-- 📊 **Clinician Audit & Review Console**: Built-in evaluation suites and role-gated review interface to audit live clinical decisions against golden benchmark vignettes.
+- **Deterministic Circuit Breaker**: Pre-empts any LLM execution if critical emergency keywords or red flags are detected. Immediate emergency UI action to **112**.
+- **Multilingual Voice Support**: Native auto-detection and low-latency response across Hindi, Bengali, English, and Hinglish.
+- **Zero-Network Offline Triage**: Pure in-browser rules and offline database ensure patient guidance even during network blackouts.
+- **End-to-End Privacy**: Field-level AES-256-GCM message encryption, coarse Geohash resolution (no exact coordinates), automatic data retention purge.
+- **Clinician Audit & Review Console**: Built-in evaluation suites and role-gated review interface to audit live clinical decisions against golden benchmark vignettes.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📦 What's in the Box
+## What's in the Box
 
 | Feature | Description |
 |---|---|
-| **🎙️ Voice Pipeline** | Mic → STT → Language Detection → Safety Engine → Triage → Facilities → Response Generator → TTS with barge-in & turn-taking |
-| **🇮🇳 Multilingual Matrix** | Bengali, Hindi, English, and Hinglish — dynamic turn-by-turn detection and seamless language switching |
-| **🛡️ Emergency Circuit Breaker** | Deterministic TypeScript safety matrix, completely independent of generative models |
-| **🩺 Clinical Triage** | Urgency scoring (`Emergency` / `Urgent` / `Routine` / `Self-care`), structured rationale, red-flag prioritization |
-| **📍 Hospital Discovery** | Google Places (New) + Routes API with curated Gurugram fallback directory |
-| **⚖️ Transparent Ranking** | Multi-factor weighted ranking (relevance, emergency capability, operational status, distance) |
-| **🤖 AI Orchestrator** | Google Gemini (with Anthropic Claude fallback) strictly bounded by server-side schemas |
-| **💾 Persistence & Security** | PostgreSQL + Prisma with AES-256-GCM field encryption, Geohash spatial masking, scheduled purging |
-| **📴 Offline Engine** | Complete triage & emergency rules run directly in browser Service Workers when offline |
-| **📈 Provable Safety Suite** | 65 labelled clinical vignettes across 4 languages with 100% emergency recall in CI |
-| **📲 Smart Care Card** | Printable/shareable emergency desk pass carrying self-contained QR data with zero server uploads |
+| ** Voice Pipeline** | Mic → STT → Language Detection → Safety Engine → Triage → Facilities → Response Generator → TTS with barge-in & turn-taking |
+| ** Multilingual Matrix** | Bengali, Hindi, English, and Hinglish — dynamic turn-by-turn detection and seamless language switching |
+| ** Emergency Circuit Breaker** | Deterministic TypeScript safety matrix, completely independent of generative models |
+| ** Clinical Triage** | Urgency scoring (`Emergency` / `Urgent` / `Routine` / `Self-care`), structured rationale, red-flag prioritization |
+| ** Hospital Discovery** | Google Places (New) + Routes API with curated Gurugram fallback directory |
+| ** Transparent Ranking** | Multi-factor weighted ranking (relevance, emergency capability, operational status, distance) |
+| ** AI Orchestrator** | Google Gemini (with Anthropic Claude fallback) strictly bounded by server-side schemas |
+| ** Persistence & Security** | PostgreSQL + Prisma with AES-256-GCM field encryption, Geohash spatial masking, scheduled purging |
+| ** Offline Engine** | Complete triage & emergency rules run directly in browser Service Workers when offline |
+| ** Provable Safety Suite** | 65 labelled clinical vignettes across 4 languages with 100% emergency recall in CI |
+| ** Smart Care Card** | Printable/shareable emergency desk pass carrying self-contained QR data with zero server uploads |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 Quick Start
+## Quick Start
 
 No Docker or database required to run local development mode with deterministic fallbacks.
 
@@ -137,9 +147,9 @@ npm run dev
 - **API Server**: [http://localhost:4000](http://localhost:4000)
 - **Safety Dashboard**: [http://localhost:3000/dashboard](http://localhost:3000/dashboard)
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Scripts & Commands
+## Scripts & Commands
 
 | Command | Purpose |
 |---|---|
@@ -152,9 +162,9 @@ npm run dev
 | `npm run db:migrate` | Runs database migrations with Prisma |
 | `npm run db:seed` | Populates curated healthcare facilities |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🏛️ Architecture & Directory Layout
+## Architecture & Directory Layout
 
 ```
 apps/
@@ -171,9 +181,9 @@ packages/
   └── db/                  Prisma client abstraction
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🤝 Contributing & Pull Requests
+## Contributing & Pull Requests
 
 Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
 
@@ -183,9 +193,9 @@ Contributions are what make the open source community such an amazing place to l
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📄 License & Medical Disclaimer
+## License & Medical Disclaimer
 
 Distributed under the MIT License.
 
@@ -194,3 +204,11 @@ Distributed under the MIT License.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=100&section=footer" width="100%" />
 </p>
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=SANJEEVANI%20VOICE%20AI%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
